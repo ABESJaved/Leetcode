@@ -13,7 +13,7 @@ class Solution {
 public:
 vector<int>v;
 void inorder(TreeNode*root){
-    if(root== NULL){
+    if(!root){
             return ;
         }
             inorder(root->left);
